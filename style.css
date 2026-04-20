@@ -1,0 +1,177 @@
+/* Resetting default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    background-color: #FCDA4D; /* Gold background for the bottom section */
+}
+
+/* Red Background Section with the curved bottom */
+.page-container {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    background-color: #931616; /* Burgundy color */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 60px 8%;
+    color: #FCDA4D;
+    /* Create the curve using clip-path */
+    clip-path: ellipse(160% 80% at 50% 0%); 
+    z-index: 1;
+}
+
+/* Brand Header */
+.header {
+    margin-bottom: 70px;
+}
+
+.logo-text {
+    font-size: 2.8rem;
+    font-weight: bold;
+    line-height: 0.85;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.logo-subtext {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    margin-top: 8px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* Login Form Styling */
+.login-section {
+    width: 100%;
+    max-width: 450px;
+    z-index: 10;
+}
+
+.welcome-msg {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    letter-spacing: 1.5px;
+    font-weight: normal;
+}
+
+.input-group {
+    margin-bottom: 22px;
+}
+
+input {
+    width: 100%;
+    background: transparent;
+    border: 2px solid #FCDA4D;
+    padding: 14px 18px;
+    color: #FCDA4D;
+    font-size: 1.1rem;
+    outline: none;
+}
+
+input::placeholder {
+    color: rgba(252, 218, 77, 0.7);
+}
+
+/* Button and Links */
+.actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 35px;
+    margin-top: 15px;
+}
+
+.sign-in-btn {
+    background-color: #FCDA4D;
+    color: #931616;
+    border: none;
+    padding: 10px 35px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.forgot-link {
+    color: #FCDA4D;
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Text visible on the yellow bottom section */
+.footer-bottom {
+    position: absolute;
+    bottom: 35px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #931616;
+    font-size: 1.4rem;
+    letter-spacing: 8px;
+    font-style: italic;
+    font-weight: bold;
+    text-transform: uppercase;
+    z-index: 0;
+}
+
+/* Decorative background elements */
+.floating-icon {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background: #FCDA4D;
+    border-radius: 50%;
+    opacity: 0.7;
+    box-shadow: inset -4px -4px 8px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.floating-icon::after {
+    content: "";
+    width: 80%;
+    height: 4px;
+    background: #931616;
+    transform: rotate(-45deg);
+}
+
+.icon-1 { top: 10%; right: 10%; transform: rotate(15deg); }
+.icon-2 { top: 55%; right: 25%; transform: scale(0.8) rotate(-10deg); }
+.icon-3 { top: 50%; left: -30px; transform: scale(1.6) rotate(45deg); }
+
+/* Small logo icon in header text */
+.user-icon-small {
+    width: 28px;
+    height: 28px;
+    background: #FCDA4D;
+    border-radius: 50%;
+    position: relative;
+    display: inline-block;
+}
+
+.user-icon-small::after {
+    content: "";
+    position: absolute;
+    top: 50%; left: 50%;
+    width: 70%; height: 3px;
+    background: #931616;
+    transform: translate(-50%, -50%) rotate(-45deg);
+}
